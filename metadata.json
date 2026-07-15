@@ -1,0 +1,6 @@
+{
+  "name": "Beasiswa Peduli Negeri",
+  "description": "Website resmi program beasiswa pendidikan Beasiswa Peduli Negeri DT Peduli untuk membantu pelajar dan mahasiswa berprestasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
